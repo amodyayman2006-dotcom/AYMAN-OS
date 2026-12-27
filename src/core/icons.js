@@ -1,0 +1,3 @@
+import { createElement as svg, Folder, FilePenLine, Calculator, SquareTerminal, Palette, Activity, Settings, Info, CalendarDays, AlarmClock, Clapperboard, Globe, Store, Code, QrCode, Cpu, ShieldCheck, ListTodo, Timer, Pipette, LayoutGrid, Bell, SlidersHorizontal, Minus, Square, X } from 'lucide'
+const icons={files:Folder,editor:FilePenLine,calc:Calculator,term:SquareTerminal,paint:Palette,tasks:Activity,settings:Settings,about:Info,calendar:CalendarDays,clock:AlarmClock,media:Clapperboard,browser:Globe,store:Store,developer:Code,qr:QrCode,monitor:Cpu,security:ShieldCheck,todo:ListTodo,focus:Timer,color:Pipette}
+export const tile=id=>{const b=document.createElement('b');b.className='tile '+id;b.append(svg(icons[id]));return b}
